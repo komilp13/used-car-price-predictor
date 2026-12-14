@@ -1,6 +1,7 @@
 # Used Car Price Predictor
 
 Notebook: https://github.com/komilp13/used-car-price-predictor/blob/main/ridge_regression_only.ipynb
+
 Data file: https://github.com/komilp13/used-car-price-predictor/blob/main/data/vehicles.csv
 
 ## Context
